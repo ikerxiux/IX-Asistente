@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o Ix.zip
+      - run: unzip -o "Ix 0.0.2.zip"
       - run: sed -i 's/|y es)/|y es|hicks|y s)/' app/src/main/java/mx/ix/app/IxService.kt
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
